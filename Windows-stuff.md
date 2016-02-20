@@ -15,6 +15,3 @@ net user administrator /active:no
 
 create rule for firewall (change name, action, protocol, and port, accordingly):
 netsh advfirewall firewall add rule name="Open Port 80" dir=in action=allow protocol=TCP localport=80
-
-change language to english:
-intlcfg.exe -all 
